@@ -1,5 +1,5 @@
 ---
-title: Out of Doors
+title: Outdoors
 ---
 
 <img src="/assets/tahoe_sunrise.jpeg" alt="A sunrise in Tahoe while pacing a friend racing a 200-miler" width="100%">
