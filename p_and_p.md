@@ -3,7 +3,7 @@ title: Presentations and Publications
 ---
 
 I presented my work from this semester on neutrino oscillation tomography at the American Geophysical Union's 2026 meeting.
-<object data="{{ '/assets/AGU_Poster_2026_Neutrino_Tomography.pdf' | relative_url }}" width="100%" height="800px" type="application/pdf">
+<object data="{{ '/assets/AGU_Poster_2026_Neutrino_Tomography.pdf' | relative_url }}" width="135%" height="600px" type="application/pdf">
   <p>Your browser does not support embedded PDFs. You can <a href="{{ '/assets/AGU_Poster_2026_Neutrino_Tomography.pdf' | relative_url }}">download the PDF</a> instead.</p>
 </object>
 
