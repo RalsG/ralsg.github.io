@@ -1,3 +1,4 @@
-remote_theme: "jekyll/minima@1e8a445"
+remote_theme: "jekyll/minima@v2.5.1"
 permalink: pretty
 google_analytics: G-BXQNG0J4J6
+cv_url: "https://drive.google.com/file/d/1TPLzNq7iRLewzhHZsdqTuVq697j4RRO4/view?usp=drive_link"
