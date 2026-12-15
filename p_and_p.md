@@ -1,5 +1,6 @@
 ---
 title: Presentations and Publications
+math: true
 ---
 
 ### Neutrino Oscillation Tomography of the Earth (NOTE)
