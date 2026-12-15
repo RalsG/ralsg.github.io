@@ -16,4 +16,4 @@ The number of neutrinos detected is proportional to detector mass and observing 
 
 
 ### Numerical Relativity
-I'm also the first author on an in-progress numerical relativity paper (working title "Black Hole Spin Diagnostics in Moving-Puncture Binary Black Hole Simulations") that we plan to publish. It's work I'm pro The implementations of all the spin calculation methods used (including at least one novel approach) can be found in my [NRPy fork](https://github.com/RalsG/nrpy).
+I'm also the first author on an in-progress numerical relativity paper (working title "Black Hole Spin Diagnostics in Moving-Puncture Binary Black Hole Simulations") that we plan to publish. The implementations of all the spin calculation methods used (including at least one novel approach) can be found in my [NRPy fork](https://github.com/RalsG/nrpy).
