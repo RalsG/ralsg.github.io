@@ -2,6 +2,8 @@ remote_theme: "jekyll/minima@v2.5.1"
 permalink: pretty
 google_analytics: G-BXQNG0J4J6
 cv_url: "https://drive.google.com/file/d/1TPLzNq7iRLewzhHZsdqTuVq697j4RRO4/view?usp=drive_link"
+title: Ralston Graves
+description: physics/math undergraduate at U of Idaho; I like working on hard questions and going outside when I get tired of that
 
 header_pages:
   - index.md
