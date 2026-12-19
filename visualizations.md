@@ -11,3 +11,12 @@ For videos with sound, the volume and pitch are both scaled to strain signal, so
   Your browser does not support the video tag.
 </video>
 
+
+<!-- SXS_BBH_0001_strain_volume_green_blue.mp4
+SXS_BBH_0001_strain_volume_orange_green.mp4
+SXS_BBH_0165_strain_volume.mp4
+SXS_BBH_0308_strain_volume.mp4
+SXS_BBH_0311_PiP_movie.mp4
+SXS_BBH_3879_BHs_spin_strain_movie.mp4
+photons_flying.mp4 -->
+
