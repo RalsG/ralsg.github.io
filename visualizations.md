@@ -25,7 +25,7 @@ The first three videos below all come from the same merger: **SXS:BBH:0001** fro
   Your browser does not support the video tag.
 </video>
 <br><br>
-The next two videos are slower and focus on the mergers of some more exotic BBH systems.
+The next two videos are slower and focus on the mergers of some more exotic orbits and spin configurations.
 
 **SXS:BBH:0165**
 <video width="100%" height="auto" controls>
