@@ -55,7 +55,7 @@ This is **SXS:BBH:3879**, a less physical example that releases two black holes 
 </video>
 <br><br>
 
-Finally, this is a fun little visualization of photons being affected by the gravity of a black hole. During the total solar eclipse of 1919, a similar lensing effect from the Sun on starlight was observed as one of the first tests of Einstein's new theory of general relativity. I originally created this as a static image for a colleague's undergraduate thesis, but decided it would make a fun video. Note that some paths move faster than others (in a way they don't physically) because each curve was stored using the same number of points.
+Finally, this is a fun little visualization of photons being affected by the gravity of a black hole. During the total solar eclipse of 1919, a similar lensing effect from the Sun on starlight was observed as one of the first tests of Einstein's new theory of general relativity. I originally created this as a static image for a colleague's undergraduate thesis, but decided it would make a fun video. *Note that some paths move faster than others (in a way they don't physically) because each curve was stored using the same number of points.*
 <video width="100%" height="auto" controls>
   <source src="/assets/videos/photons_flying.mp4" type="video/mp4">
   Your browser does not support the video tag.
